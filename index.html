@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c35">
+  <meta name="description" content="Aprende números binarios y compuertas lógicas experimentando con bits, tablas de verdad y circuitos paso a paso.">
+  <title>Bit a Bit · Lógica digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./lessons.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar a la lección</a>
+  <header class="site-header">
+    <a class="brand" href="#bits" aria-label="Bit a Bit, primera lección">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>Bit<span class="brand-accent"> a </span>Bit<small>Lógica digital</small></span>
+    </a>
+    <div class="header-progress">
+      <div class="progress-label"><span>Tu progreso</span><span id="progress-text">0 / 7 lecciones</span></div>
+      <progress id="progress" value="0" max="7" aria-label="Lecciones completadas"></progress>
+    </div>
+    <button class="menu-button" type="button" aria-controls="course-nav" aria-expanded="false"><span aria-hidden="true">☰</span> Lecciones</button>
+  </header>
+  <div class="site-layout">
+    <aside class="sidebar" id="course-nav">
+      <nav aria-label="Lecciones del curso" id="lesson-menu"></nav>
+      <div class="sidebar-note"><span class="note-icon" aria-hidden="true">↳</span><p><strong>Aprende haciendo</strong><br>Prueba, observa y completa los retos a tu ritmo.</p></div>
+    </aside>
+    <main class="main" id="contenido" tabindex="-1">
+      <article class="lesson" id="lesson"></article>
+      <footer class="site-footer"><span>Bit a Bit</span><span>Lógica digital interactiva</span></footer>
+      <noscript>Activa JavaScript para abrir las lecciones y usar los ejercicios interactivos.</noscript>
+    </main>
+  </div>
+</body>
+</html>
