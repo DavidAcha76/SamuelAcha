@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111c35">
+  <meta name="theme-color" content="#0c1530">
   <meta name="description" content="Aprende números binarios y compuertas lógicas experimentando con bits, tablas de verdad y circuitos paso a paso.">
   <title>Bit a Bit · Lógica digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <script src="./lessons.js" defer></script>
   <script src="./app.js" defer></script>
@@ -22,14 +22,24 @@
     </a>
     <div class="header-progress">
       <div class="progress-label"><span>Tu progreso</span><span id="progress-text">0 / 7 lecciones</span></div>
-      <progress id="progress" value="0" max="7" aria-label="Lecciones completadas"></progress>
+      <div class="progress-segments" id="progress-segments" aria-hidden="true"></div>
+      <progress class="sr-only" id="progress" value="0" max="7" aria-label="Lecciones completadas"></progress>
     </div>
-    <button class="menu-button" type="button" aria-controls="course-nav" aria-expanded="false"><span aria-hidden="true">☰</span> Lecciones</button>
+    <button class="menu-button" type="button" aria-controls="course-nav" aria-expanded="false">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Lecciones
+    </button>
   </header>
   <div class="site-layout">
     <aside class="sidebar" id="course-nav">
       <nav aria-label="Lecciones del curso" id="lesson-menu"></nav>
-      <div class="sidebar-note"><span class="note-icon" aria-hidden="true">↳</span><p><strong>Aprende haciendo</strong><br>Prueba, observa y completa los retos a tu ritmo.</p></div>
+      <div class="sidebar-note">
+        <p class="note-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><path d="m6.5 6.5 2 2M15.5 15.5l2 2M6.5 17.5l2-2M15.5 8.5l2-2"/></svg> Aprende haciendo</p>
+        <ol class="note-steps">
+          <li><span>1</span> Explora el laboratorio</li>
+          <li><span>2</span> Comprende la idea</li>
+          <li><span>3</span> Practica y avanza</li>
+        </ol>
+      </div>
     </aside>
     <main class="main" id="contenido" tabindex="-1">
       <article class="lesson" id="lesson"></article>
